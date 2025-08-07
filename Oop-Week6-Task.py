@@ -67,7 +67,7 @@ class DrawingApp:
                 self.pen.reset()
                 
                 pattern = self.patterns.get(user_input.lower(), user_input)
-                if pattern not in self.pchatterns.values():
+                if pattern not in self.patterns.values():
                     print(f"\nDrawing custom pattern: {user_input}")
                 else:
                     print(f"\nDrawing a {user_input}")
